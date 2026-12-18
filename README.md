@@ -8,6 +8,7 @@
 
 | 分野 | テーマ | こんなときに読む |
 | --- | --- | --- |
+| 設計（architecture） | [ビジネスルールの見分け方](architecture/business-rules.md) | あるコードをドメイン層に置くか、外側（DB・HTTP）に置くか迷ったとき |
 | 設計（architecture） | [Notionの編集の保存の仕組み](architecture/notion-editing-model.md) | エディタの保存処理を作るとき。Notionが速く感じる理由を知りたいとき |
 | データベース（database） | [フラクショナルインデックス](database/fractional-indexing.md) | ドラッグで並べ替えられるリストの順番を、DBに保存するとき |
 | 文字列（text） | [文字列の位置の数え方](text/string-positions.md) | 「何文字目」をブラウザとサーバーでやり取りするとき。UTF-8とUTF-16の違いを知りたいとき |
