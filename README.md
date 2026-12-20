@@ -13,4 +13,5 @@
 | 設計（architecture） | [Notionの編集の保存の仕組み](architecture/notion-editing-model.md) | エディタの保存処理を作るとき。Notionが速く感じる理由を知りたいとき |
 | データベース（database） | [フラクショナルインデックス](database/fractional-indexing.md) | ドラッグで並べ替えられるリストの順番を、DBに保存するとき |
 | データベース（database） | [楽観的ロック](database/optimistic-locking.md) | 同じデータを同時に保存されたとき、後の保存で上書きされないようにしたいとき |
+| Git（git） | [git switch と git restore](git/switch-and-restore.md) | `git checkout` との違いを知りたいとき。ブランチの切り替えとファイルの巻き戻しを取り違えたくないとき |
 | 文字列（text） | [文字列の位置の数え方](text/string-positions.md) | 「何文字目」をブラウザとサーバーでやり取りするとき。UTF-8とUTF-16の違いを知りたいとき |
