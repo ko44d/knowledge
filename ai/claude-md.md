@@ -81,7 +81,7 @@ Claude への指示を書ける場所は `CLAUDE.md` だけではなく、claude
 ```mermaid
 flowchart LR
   subgraph place["指示の置き場所"]
-    account["claude.ai の<br/>個人の指示<br/>マイClaude > 指示"]
+    account["個人の指示"]
     repo["リポジトリの<br/>CLAUDE.md と<br/>.claude/rules/"]
     home["自分のPCの<br/>~/.claude/"]
   end
