@@ -76,12 +76,12 @@ paths:
 
 ## どこで動かすかで、読まれるものが変わる
 
-Claude への指示を書ける場所は `CLAUDE.md` だけではなく、claude.ai の設定にもあります。どれが読まれるかは、Claude がどこで動いているかで決まります。
+Claude への指示を書ける場所は `CLAUDE.md` だけではなく、claude.ai の設定にもあります。この記事では、設定の「マイClaude > 指示」（英語の画面では Your Claude > Instructions）に書くものを「個人の指示」と呼びます。どれが読まれるかは、Claude がどこで動いているかで決まります。
 
 ```mermaid
 flowchart LR
   subgraph place["指示の置き場所"]
-    account["claude.ai の<br/>個人の指示"]
+    account["claude.ai の<br/>個人の指示<br/>マイClaude > 指示"]
     repo["リポジトリの<br/>CLAUDE.md と<br/>.claude/rules/"]
     home["自分のPCの<br/>~/.claude/"]
   end
@@ -104,7 +104,7 @@ flowchart LR
 
 | 指示の置き場所 | claude.ai の普通のチャット | 自分のPCの Claude Code | クラウドの Claude Code |
 | --- | --- | --- | --- |
-| claude.ai の個人の指示（Settings の Instructions） | 読まれる | 未確認 | プロジェクト機能のスレッドでは読まれた。それ以外は未確認 |
+| claude.ai の個人の指示（設定の「マイClaude > 指示」） | 読まれる | 未確認 | プロジェクト機能のスレッドでは読まれた。それ以外は未確認 |
 | 自分のPCの `~/.claude/CLAUDE.md`、`~/.claude/rules/` | 読まれない | 読まれる | 読まれない |
 | リポジトリの `CLAUDE.md`、`.claude/rules/` | 読まれない | 読まれる | 読まれる |
 
