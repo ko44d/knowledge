@@ -124,7 +124,7 @@ flowchart LR
 
 クラウドのセッションは、新しい仮想マシンにリポジトリをクローンして始まります。`~/.claude/` は自分のPCにしかないので、クラウドには届きません（[Configure cloud environments](https://code.claude.com/docs/en/cloud-environments)）。
 
-PCの設定を自動で送らない理由は、公式には見つけられませんでした。`~/.claude/` には、ログインの認証情報（`.credentials.json`）や会話の記録も入ることがあります（[Explore the .claude directory](https://code.claude.com/docs/en/claude-directory)）。ここからは推測ですが、自動で送らないほうが安全、という判断かもしれません。
+PCの設定を自動で送らない理由は、公式には見つけられませんでした。`~/.claude/` には、ログインの認証情報（`.credentials.json`）や会話の記録も入ることがあります（[Explore the .claude directory](https://code.claude.com/docs/en/claude-directory)）。自動で送らないほうが安全、という判断かもしれません。
 
 上の表の3つの置き場所のうち、自分のPCとクラウドの両方で読まれると公式に確かめられるのは、リポジトリだけです。
 
