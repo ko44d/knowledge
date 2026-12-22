@@ -78,6 +78,30 @@ paths:
 
 Claude への指示を書ける場所は `CLAUDE.md` だけではなく、claude.ai の設定にもあります。どれが読まれるかは、Claude がどこで動いているかで決まります。
 
+```mermaid
+flowchart LR
+  subgraph place["指示の置き場所"]
+    account["claude.ai の<br/>個人の指示"]
+    repo["リポジトリの<br/>CLAUDE.md と<br/>.claude/rules/"]
+    home["自分のPCの<br/>~/.claude/"]
+  end
+  subgraph run["Claude が動く場所"]
+    chat["claude.ai の<br/>普通のチャット"]
+    cloud["クラウドの<br/>Claude Code"]
+    pc["自分のPCの<br/>Claude Code"]
+  end
+  account --> chat
+  account -. 一部だけ確認 .-> cloud
+  account -. 未確認 .-> pc
+  repo --> cloud
+  repo --> pc
+  home --> pc
+```
+
+実線は読まれるもの、点線は一部しか確かめていないか、未確認のものです。線がない組み合わせは読まれません。クラウドの Claude Code には `~/.claude/` からの線がなく、両方の Claude Code に実線が届くのはリポジトリだけです。
+
+同じ内容を表にすると、次のようになります。
+
 | 指示の置き場所 | claude.ai の普通のチャット | 自分のPCの Claude Code | クラウドの Claude Code |
 | --- | --- | --- | --- |
 | claude.ai の個人の指示（Settings の Instructions） | 読まれる | 未確認 | プロジェクト機能のスレッドでは読まれた。それ以外は未確認 |
