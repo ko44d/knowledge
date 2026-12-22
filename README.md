@@ -8,6 +8,7 @@
 
 | 分野 | テーマ | こんなときに読む |
 | --- | --- | --- |
+| AI（ai） | [CLAUDE.mdの書き方と置き場所](ai/claude-md.md) | Claude Code への指示をどこに書くか迷ったとき。書いたルールが効いていないとき。手元とクラウドの両方で同じルールを使いたいとき |
 | API（api） | [エラー形式（Problem Details）](api/error-format.md) | APIのエラーの本文をどんな形にするか決めるとき。RFC 9457 と独自形式で迷ったとき |
 | API（api） | [HTTPメソッドとステータスコード](api/methods-and-status.md) | 400と422、409と412、403と404のどれを返すか迷ったとき。POST・PUT・PATCHを選ぶとき |
 | API（api） | [バージョニングと互換性](api/versioning.md) | 公開したAPIを変えるとき、使っている側が壊れないか確かめたいとき。バージョンをURL・ヘッダーのどこに入れるか迷ったとき |
