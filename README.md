@@ -8,6 +8,7 @@
 
 | 分野 | テーマ | こんなときに読む |
 | --- | --- | --- |
+| API（api） | [エラー形式（Problem Details）](api/error-format.md) | APIのエラーの本文をどんな形にするか決めるとき。RFC 9457 と独自形式で迷ったとき |
 | 設計（architecture） | [CRDT](architecture/crdt.md) | 複数人の同時編集を作るとき。楽観的ロックとどちらにするか迷ったとき |
 | 設計（architecture） | [ビジネスルールの見分け方](architecture/business-rules.md) | あるコードをドメイン層に置くか、外側（DB・HTTP）に置くか迷ったとき |
 | 設計（architecture） | [Notionの編集の保存の仕組み](architecture/notion-editing-model.md) | エディタの保存処理を作るとき。Notionが速く感じる理由を知りたいとき |
