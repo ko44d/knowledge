@@ -8,6 +8,7 @@
 
 | 分野 | テーマ | こんなときに読む |
 | --- | --- | --- |
+| 会計（accounting） | [補助科目と取引先の違い](accounting/sub-accounts-and-partners.md) | 補助科目と取引先のどちらで管理するか迷ったとき。仕訳の付け足しの情報をデータのどこに持たせるか決めるとき |
 | AI（ai） | [CLAUDE.mdの書き方と置き場所](ai/claude-md.md) | Claude Code への指示をどこに書くか迷ったとき。書いたルールが効いていないとき。手元とクラウドの両方で同じルールを使いたいとき |
 | API（api） | [エラー形式（Problem Details）](api/error-format.md) | APIのエラーの本文をどんな形にするか決めるとき。RFC 9457 と独自形式で迷ったとき |
 | API（api） | [HTTPメソッドとステータスコード](api/methods-and-status.md) | 400と422、409と412、403と404のどれを返すか迷ったとき。POST・PUT・PATCHを選ぶとき |
