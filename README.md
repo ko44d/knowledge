@@ -8,7 +8,7 @@
 
 | 分野 | テーマ | こんなときに読む |
 | --- | --- | --- |
-| AI（ai） | [CLAUDE.mdの書き方と置き場所](ai/claude-md.md) | Claude Code への指示をどこに書くか迷ったとき。書いたルールが効いていないとき |
+| AI（ai） | [CLAUDE.mdの書き方と置き場所](ai/claude-md.md) | Claude Code への指示をどこに書くか迷ったとき。書いたルールが効いていないとき。手元とクラウドの両方で同じルールを使いたいとき |
 | API（api） | [エラー形式（Problem Details）](api/error-format.md) | APIのエラーの本文をどんな形にするか決めるとき。RFC 9457 と独自形式で迷ったとき |
 | 設計（architecture） | [CRDT](architecture/crdt.md) | 複数人の同時編集を作るとき。楽観的ロックとどちらにするか迷ったとき |
 | 設計（architecture） | [ビジネスルールの見分け方](architecture/business-rules.md) | あるコードをドメイン層に置くか、外側（DB・HTTP）に置くか迷ったとき |
