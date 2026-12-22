@@ -23,6 +23,30 @@
 
 Microsoft の ODBC のドキュメントでも、読んだときの版や値を WHERE 句に入れて UPDATE し、その間に行が変わっていれば失敗させる方法として説明されています（[Optimistic Concurrency](https://learn.microsoft.com/en-us/sql/odbc/reference/develop-app/optimistic-concurrency)）。Martin Fowler の『Patterns of Enterprise Application Architecture』では Optimistic Offline Lock という名前で、衝突を検知してトランザクションを取り消す方法として載っています（[Optimistic Offline Lock](https://www.martinfowler.com/eaaCatalog/optimisticOfflineLock.html)）。
 
+## HTTPの標準で渡す：ETag と If-Match
+
+版番号は、本文の項目として渡すほかに、HTTPのヘッダーでも渡せます。
+
+```http
+GET /pages/1
+→ 200 OK
+  ETag: "5"
+
+PUT /pages/1
+If-Match: "5"
+→ 204 No Content            一致したので保存した
+→ 412 Precondition Failed   ほかの誰かが先に保存していた
+```
+
+`ETag` は、今の内容を表す目印です。版番号のほか、内容のハッシュも使えます。[RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.txt) は `If-Match` の主な用途として、同時の更新でうっかり上書きする問題（lost update）を防ぐことを挙げています。
+
+断るときのステータスコードは、渡し方で変わります。`If-Match` で渡したなら 412、本文の項目で渡したなら 409 です（[HTTPメソッドとステータスコード](../api/methods-and-status.md)）。
+
+- **ヘッダーで渡す**: どのAPIでも同じ書き方になり、HTTPを知っているツールにも意味が通じる
+- **本文で渡す**: ヘッダーを扱わずに済み、保存する内容と版番号を1つのJSONにまとめられる
+
+どちらでも、下で説明する同時到着への備えは要ります。
+
 ## アプリのチェックだけでは足りない場合
 
 「最新の版を読む → 5と比べる → 版6を書く」をアプリで順に行うと、同時に2件来たときにすり抜けることがあります。
