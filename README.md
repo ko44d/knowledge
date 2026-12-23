@@ -15,6 +15,7 @@
 | API（api） | [バージョニングと互換性](api/versioning.md) | 公開したAPIを変えるとき、使っている側が壊れないか確かめたいとき。バージョンをURL・ヘッダーのどこに入れるか迷ったとき |
 | API（api） | [ページング](api/pagination.md) | 一覧を返すAPIを作るとき。オフセットとカーソルのどちらにするか迷ったとき |
 | API（api） | [冪等性と Idempotency-Key](api/idempotency.md) | 送り直しや二度押しで、注文などが二重に作られるのを防ぎたいとき |
+| API（api） | [GraphQL](api/graphql.md) | GraphQL が何かを知りたいとき。REST と GraphQL のどちらでAPIを作るか迷ったとき |
 | 設計（architecture） | [CRDT](architecture/crdt.md) | 複数人の同時編集を作るとき。楽観的ロックとどちらにするか迷ったとき |
 | 設計（architecture） | [ビジネスルールの見分け方](architecture/business-rules.md) | あるコードをドメイン層に置くか、外側（DB・HTTP）に置くか迷ったとき |
 | 設計（architecture） | [Notionの編集の保存の仕組み](architecture/notion-editing-model.md) | エディタの保存処理を作るとき。Notionが速く感じる理由を知りたいとき |
